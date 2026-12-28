@@ -11,9 +11,9 @@ local EXECUTOR_NAME="Unknown"
 pcall(function() if identifyexecutor then EXECUTOR_NAME=identifyexecutor() end end)
 local IS_DELTA=EXECUTOR_NAME:lower():find("delta")~=nil
 
-local ALLOWED_PLACE_ID=75753413268977
+local ALLOWED_PLACE_ID=67
 if game.PlaceId~=ALLOWED_PLACE_ID then
-    pcall(function() LP:Kick("KJ TEST") end)
+    pcall(function() LP:Kick("Script disabled") end)
     return
 end
 
